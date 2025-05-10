@@ -10,6 +10,8 @@
 
 [Divination](https://github.com/diabpsx/divination) is a collection of tools for interacting with the PlayStation file formats.
 
+[Diablo 1 Graphics Tool](https://github.com/diasurgical/d1-graphics-tool) can display and edit Diablo 1 assets (`CEL`/`CL2` graphics files and `PAL`/`TRN`/`TIL`/`MIN`/`SOL`/`AMP` metadata).
+
 # Tools
 
 ### MPQ related tools
