@@ -1,5 +1,9 @@
 # Resources
 
+## File formats
+
+[Diablo 1 and Hellfire file formats specifications](https://github.com/savagesteel/d1-file-formats) provides precise specifications for Diablo 1 (and Hellfire add-on) file formats.
+
 ## PlayStation resources
 
 ### Decompilation
